@@ -1,0 +1,2 @@
+{"type":"user","message":{"content":"Which tree is marked on the map?"}}
+{"type":"assistant","message":{"content":[{"type":"text","text":"The oak."}]}}
